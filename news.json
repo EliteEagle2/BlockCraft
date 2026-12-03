@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "0.5.3",
+      "version": "0.5.3",
+      "title": "Blockcraft: Skywright 0.5.3, the Radiance Update",
+      "subtitle": "A new Effects option: glow, color, light shafts, mist, soft shade and Fancy water. Fast keeps the look you know.",
+      "bullets": [
+        "A new Effects option: Fast, Fancy or Custom, with Fast the look you know",
+        "Bloom, color grading and a vignette; sun shafts, Mist and Ambient Shade",
+        "Fancy water: clear shallows, deep color, shore foam and the sky's shine"
+      ],
+      "date": "2026-12-02",
+      "tag": "Release",
+      "body": "The Radiance Update adds a new Effects option: Fast is the look you know, Fancy turns the new effects on, and changing one effect makes it Custom. Find it in Options > Video > Effects (Classic: Options > Video Settings > Effect Settings).\n\nBloom gives a soft glow to lava, fire, torches, glowstone, the Hearth, meteors, lightning and creatures' eyes, and the Anchor Golem's beam glows like lightning. Glowstone keeps its dark mortar under the glow. Color grading tints sunrise, sunset, night, rain, caves and sky-storms a little, and a vignette darkens the corners.\n\nSun Shafts: rays of light from a low sun, and faint ones from the moon. Mist: a soft haze at sunrise, sunset and night, in rain, caves and sky-storms, thinner high up. Ambient Shade: soft shade where things meet the ground and walls.\n\nFancy water: shallow water is clear enough to show its bed, deep water takes its biome's color, foam gathers along the shore, and still water shows the sky and a glint of the sun or moon. Running water looks as on Fast.\n\nThe game picks Fast or Fancy for your graphics card once and says so in chat. If effects keep you under 30 fps, it tells you once. F3 shows each effect's cost.\n\nKnown issues: the Duskwalker and Sandwraith attacks are silent; the Hollowborn, Deepcoil Eel and Anchor Golem get their new look later; flowing water and lava repeat smaller than still.\n\nNext up: 0.5.4, the Ultra & Skyglow Update, with the Ultra effects preset and the new Video Settings.",
+      "image": null,
+      "url": null
+    },
+    {
       "id": "0.5.2",
       "version": "0.5.2",
       "title": "Blockcraft: Skywright 0.5.2, the Performance patch",

@@ -23,21 +23,22 @@ dimension, and decide the fate of the world.
 or **Freeroam** (no story, every place still reachable). A Freeroam world can switch to Story any
 time.
 
-**Blockcraft extras.** Settlements to grow and trade with, roguelike dungeons, new weapons such as
-spears, war hammers and daggers, a stamina and dodge system, seasons and temperature, meteor showers
-and blood moons, a minimap with waypoints, a recipe browser, inventory sorting and a journal that
-records your discoveries. Optional features such as seasons, temperature and blood moons can be turned
-off per world.
+**Blockcraft extras.** New weapons such as spears, war hammers and daggers, a stamina and dodge system,
+a minimap with waypoints, a recipe browser, inventory sorting and a journal that records your
+discoveries. Coming in later updates: settlements to grow and trade with, roguelike dungeons, seasons
+and temperature, and meteor showers (see the table below).
 
 **Resource packs.** Blocks, items and the Classic menu style work with resource packs made for the
-popular block game, so you can bring your favourite textures.
+popular block game, so you can bring your favorite textures.
 
 ## Where it is now
 
-Blockcraft is in **Alpha**. The latest version is **0.5.0, the Creatures Update**: eight original creatures, a guardian in each
-Anchor, the Anchor Golem, bows, shields and new weapons, stamina and dodge, and falling meteors. Next up is a
-snapshot making the Sunken Observatory fully playable, then the **Harvest Update (0.6.0)**. It's being
-built in public updates; each one adds a piece of the plan:
+Blockcraft is in **Alpha**. The latest version is **0.5.3, the Radiance Update**: a new **Effects** option in
+Video Settings. **Fast** is the look you know, pixel for pixel; **Fancy** adds bloom, color grading, a vignette,
+sun shafts, mist, Ambient Shade and Fancy Water (clear shallows, shore foam and the sky's shine on still water);
+**Custom** lets you pick each one. The game picks Fast or Fancy for your graphics card, and F3 shows what each
+effect costs. Next up is the **Ultra & Skyglow Update (0.5.4)**, then the
+**Together Update (0.6.0)**. It's being built in public updates; each one adds a piece of the plan:
 
 | Version | Update | What it adds |
 |---|---|---|
@@ -48,13 +49,19 @@ built in public updates; each one adds a piece of the plan:
 | 0.3.0 | Home Update | A Hearth that makes your home your own, chests, beds, signs, stairs, doors and more building blocks, a recipe browser and inventory sorting |
 | 0.4.0 | World Update | New biomes, mountains, rebuilt caves, wind and sky-storms, a minimap, the first Anchors |
 | 0.5.0 | Creatures Update | Brand-new animals and monsters, combat, bows and shields, new weapons, the first boss |
-| 0.6.0 | Harvest Update | Farming, breeding, fishing, seasons and temperature |
-| 0.7.0 | Sound Update | Music and sound, the Chronicle (your adventure written in your Journal), world events, the Journal, Story and Freeroam |
-| 0.8.0 | Magic Update | Glyph Inscription (carve ancient glyphs into your gear) and Infusions (brew draughts from rare ingredients) |
-| 0.9.0 | Machines Update | Resonance circuits to build your own machines, and the Anchors' puzzles |
-| 0.10.0 | Adventure Update | Settlements, dungeons and all six Anchor trials |
+| 0.5.1 | Texture Update | Every block, item and particle texture remade, with the old look kept as a built-in pack |
+| 0.5.2 | Creatures patch | Smoother play at high render distances, old worlds repaired, and fixes from the 0.5.0 playtest |
+| 0.5.3 | Radiance Update | The Effects option: Fast, Fancy and Custom, with bloom, color grading, sun shafts, mist, Ambient Shade and Fancy Water |
+| 0.5.4 | Ultra & Skyglow Update | The Ultra preset: soft shadows, volumetric fog and reflective water; depth of field and motion blur you can turn on; and a new Video Settings |
+| 0.6.0 | Together Update | Play together with join codes, 2-16 players, hosted by a player |
+| 0.7.0 | Regions Update | New regions to explore |
+| 0.8.0 | Harvest Update | Farming, breeding, fishing, seasons and temperature |
+| 0.9.0 | Sound Update | Music and sound, the Chronicle (your adventure written in your Journal), world events, and more of the Story |
+| 0.10.0 | Magic Update | Glyph Inscription (carve ancient glyphs into your gear) and Infusions (brew draughts from rare ingredients) |
+| 0.11.0 | Machines Update | Resonance circuits to build your own machines, and the Anchors' puzzles |
+| 0.12.0 | Adventure Update | Settlements, dungeons and all six Anchor trials |
 | **1.0.0** | **Full release** | The Aether, the final boss and the ending of The Shattered Sky |
-| 1.1.0 | Together Update | Multiplayer, dedicated servers and join codes |
+| 1.1.0 | Everywhere Update | Mac and Linux releases |
 | 1.2.0 | Expansion Update | The groundwork for new stories |
 
 After that, new adventures arrive as **Sagas** (a whole new story) and **Chapters** (more of a Saga
@@ -87,6 +94,20 @@ download.
 Your worlds, screenshots and settings are kept when you update or uninstall, unless you tick
 "Also delete my game data" while uninstalling.
 
+## System requirements
+
+| | Minimum | Recommended |
+|---|---|---|
+| Graphics | Integrated graphics of the AMD Radeon 760M class, with OpenGL 3.3 | A dedicated card of the NVIDIA GeForce RTX 5050 laptop class, with OpenGL 3.3 |
+| Performance | Smooth (over 60 fps) in Fast and Fancy at 1920 x 1080, render distance 12, on both. | |
+| Memory | 8 GB (the game itself uses 2 GB) | 16 GB |
+| Tested on | AMD Ryzen 5 240 with Radeon 760M, 32 GB RAM | The same laptop with an RTX 5050 (32 GB RAM); also a desktop with an RTX 3060 Ti, Ryzen 5 3600 and 16 GB RAM |
+| Operating system | Windows 11 (tested). Other systems not tested yet. | |
+| Java | Included (Java 25); nothing to install. | |
+| Disk space | About 150 MB, and room for your worlds | |
+
+Ultra and Blockcraft Shaders arrive in 0.5.4 and work best on a dedicated graphics card.
+
 ## Using your graphics card
 
 Laptops often have two graphics chips: a built-in one and a faster NVIDIA or AMD card. Windows may
@@ -102,7 +123,7 @@ start Blockcraft on the built-in one, which makes it slower. To use the faster c
    **Options**, then **High performance**, then **Save**).
 4. Start the game again.
 
-To check which card the game uses, open **Options › Video** in game (**Video Settings** in the Classic
+Fancy is made for a faster card; on a built-in chip, Fast keeps the game smooth. To check which card the game uses, open **Options › Video** in game (**Video Settings** in the Classic
 theme): the **Graphics card** line at the bottom names it. The F3 screen shows it too, on the right.
 
 ## What is in this repository
