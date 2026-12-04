@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "26w49b",
+      "version": "26w49b",
+      "title": "Snapshot 26w49b: the first look at 0.5.4, the Ultra & Skyglow Update",
+      "subtitle": "This is a test snapshot. Back up your worlds before playing.",
+      "bullets": [
+        "Ultra effects preset: sun shadows, beams of light through shaded air, and water that reflects the land.",
+        "Depth of field and motion blur, off by default. Turn them on in Video Settings.",
+        "New Video Settings: reorganized into clear pages, with tooltips on every option."
+      ],
+      "date": "2026-12-04",
+      "tag": "Snapshot",
+      "body": "New\n- Ultra effects preset: sun shadows, beams of light through shaded air, and water that reflects the land. Find it in Options > Video Settings > Effects (Classic: Options > Video Settings > Effect Settings).\n- Depth of field and motion blur, off by default. Turn them on in Video Settings.\n- Reduce Motion Effects for anyone sensitive to motion.\n- New Video Settings: reorganized into clear pages, with tooltips on every option.\n- Optimize for My PC: measures your computer and picks good settings for it.\n- Theme cards on the Interface page, and Zoom on the C key.\n\nFixes\n- No freeze when you change Effects (\"Preparing shaders...\" shows while the menu is open).\n- Torch and furnace flames no longer drift away in the wind.\n- Damaged worlds open from their backup.\n- A clear message when a world is locked, and when you reach the waypoint limit.\n- Boulders no longer land on camps and ruins.\n\nTell us what you find. Ultra is new and we want to hear how it runs on your PC.",
+      "image": null,
+      "url": null
+    },
+    {
       "id": "0.5.3",
       "version": "0.5.3",
       "title": "Blockcraft: Skywright 0.5.3, the Radiance Update",
