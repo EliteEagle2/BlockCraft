@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "26w50a",
+      "version": "26w50a",
+      "title": "Snapshot 26w50a: fixes",
+      "subtitle": "This is a test snapshot. Back up your worlds before playing.",
+      "bullets": [
+        "Shaders could be turned on in 26w49b though not ready",
+        "A large shader pack could stop the game starting",
+        "Some saved settings were lost on exit"
+      ],
+      "date": "2026-12-05",
+      "tag": "Snapshot",
+      "body": "Fixes\n- Shaders could be turned on in 26w49b though not ready.\n- A large shader pack could stop the game starting.\n- Some saved settings were lost on exit.",
+      "image": null,
+      "url": null
+    },
+    {
       "id": "26w49b",
       "version": "26w49b",
       "title": "Snapshot 26w49b: the first look at 0.5.4, the Ultra & Skyglow Update",

@@ -1,9 +1,16 @@
 {
   "latest": {
     "release": "0.5.3",
-    "snapshot": "26w49b"
+    "snapshot": "26w50a"
   },
   "versions": [
+    {
+      "id": "26w50a",
+      "type": "snapshot",
+      "releaseTime": "2026-12-05T18:43:27Z",
+      "url": "26w50a/26w50a.json",
+      "sha256": "25c928b00b3b5a7e40c36334b684b972a212e32e9d471fa424b513c330323467"
+    },
     {
       "id": "26w49b",
       "type": "snapshot",
