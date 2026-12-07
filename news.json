@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "0.5.4",
+      "version": "0.5.4",
+      "title": "Blockcraft: Skywright 0.5.4, the Ultra & Skyglow Update",
+      "subtitle": "Ultra graphics with sun shadows, light beams and water that reflects the land, Blockcraft Shaders, and new Video Settings.",
+      "bullets": [
+        "Ultra: sun shadows, beams of light through shaded air, and water that reflects the land",
+        "Blockcraft Shaders: drifting clouds, a glowing sky, rain on wet streets, and shader packs you can add",
+        "New Video Settings, with Optimize for My PC and Zoom on C"
+      ],
+      "date": "2026-12-07",
+      "tag": "Release",
+      "body": "The Ultra & Skyglow Update adds Ultra, a new Effects preset above Fancy, and Blockcraft Shaders, a new look for the whole world. Fast and Fancy look exactly as they did in 0.5.3. Find Ultra in Options > Video > Effects (Classic: Options > Video Settings... > Effects...).\n\nUltra: the sun casts shadows across the land, and creatures cast them too; a creature in shade is shaded like the ground around it. Shadows are deep in the open and under a lone tree, while a forest floor stays bright. Beams of light show clearly in shade and in dark rooms, and still water reflects the land far into the distance, calm even far away. Depth of Field and Motion Blur are two new options, off by default, on Ultra too; Reduce Motion Effects turns both off. If you had Reduce UI Motion on or Distortion Effects at 0, it starts on for you.\n\nBlockcraft Shaders: pick it in Options > Video > Shaders... (Classic: Options > Video Settings... > Shaders...). Volumetric Clouds gives the clouds depth, Sky Scattering makes the sky glow blue by day and gold at sunrise and sunset, and Soft Shadows softens Ultra's shadows. Rain falls from the clouds, rings on water and makes the streets shine under lamps. Water turns dark in rain and at night and stays clear on sunny days. Torches and lava shine as light, glowstone glows softly, and lava shows its pattern near and far. On a clear day, lava and lamps give only a small light, so the sunlit stone around them keeps its color. The Shaders menu tells you when your graphics card may struggle.\n\nShader packs: put packs made in Blockcraft's own format into the shaderpacks folder (Open folder, in the Shaders menu), pick one, and change its settings with Shader Options. If a pack can't load, the game switches to Blockcraft Shaders and tells you; a slow pack asks once whether to switch. The Shader Pack Guide explains the format.\n\nUltra and Blockcraft Shaders work best on a dedicated graphics card. On first start the game still picks Fast or Fancy for your card.\n\nNew Video Settings: every option sorted onto clear pages, with a tooltip on each, in both themes. Optimize for My PC measures your computer and picks good settings for it. New options for Leaves, Rain & Snow, Smooth FPS and Chunk Loading keep today's behavior by default. Hold C to zoom. The Interface page shows the themes as cards. Changing Effects no longer stutters: \"Preparing shaders...\" shows while the menu is open.\n\nWorlds: if a damaged world can't be opened, the \"Couldn't open this world\" message now names the damaged file. A world that is open in another copy of Blockcraft says so. Each world keeps up to 1,000 waypoints, and death points are always saved, even at the limit. In newly explored land, boulders, fallen logs and surface lakes no longer land on camps, watchtowers and ruins. Torch and furnace flames no longer drift away in the wind. The menu art now loads at start on the installed game, so the first menu you open doesn't hitch.\n\nKnown issues: the Duskwalker and Sandwraith attacks are silent; the Hollowborn, Deepcoil Eel and Anchor Golem get their new look later; flowing water and lava repeat smaller than still; with Blockcraft Shaders, a sky-storm looks like ordinary rain for now.\n\nNext up: 0.6.0, the Together Update: play together with friends using a join code, 2 to 16 players, hosted by a player.",
+      "image": null,
+      "url": null
+    },
+    {
       "id": "26w50a",
       "version": "26w50a",
       "title": "Snapshot 26w50a: fixes",

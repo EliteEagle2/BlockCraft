@@ -1,9 +1,16 @@
 {
   "latest": {
-    "release": "0.5.3",
+    "release": "0.5.4",
     "snapshot": "26w50a"
   },
   "versions": [
+    {
+      "id": "0.5.4",
+      "type": "release",
+      "releaseTime": "2026-12-07T13:06:34Z",
+      "url": "0.5.4/0.5.4.json",
+      "sha256": "25ded782dca92a55de015048e9896192066f2557b22860b4b35588e87f7af406"
+    },
     {
       "id": "26w50a",
       "type": "snapshot",
