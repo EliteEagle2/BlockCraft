@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "0.5.4.1",
+      "version": "0.5.4.1",
+      "title": "Blockcraft: Skywright 0.5.4.1",
+      "subtitle": "A small fix-up for the Ultra & Skyglow Update: calmer water, darker storms and no shaking on the death screen.",
+      "bullets": [
+        "Blockcraft Shaders: no more night haze, calm water at one slow speed, still water under ice",
+        "Shaders: a dark grey storm at dusk, the setting sun on the horizon, a softer sun in rain",
+        "Fast and Fancy: rainy sunsets fade; every look: the death screen no longer shakes"
+      ],
+      "date": "2026-12-08",
+      "tag": "Release",
+      "body": "A small fix-up for the Ultra & Skyglow Update.\n\nBlockcraft Shaders: after sunset, and in light rain at night, the far sea and land no longer glow a bright pinkish white against a dark sky. The distance now fades into the sky behind it, and the dark spikes and white streaks over far kelp beds are gone. The water's waves now move at one slow, calm speed at every time of day and in every weather, and the water and the distant clouds no longer jump once a game day. A frozen lake no longer shows the moving water pattern through the ice. A rainy sunset now darkens to an even dark grey storm sky instead of going nearly black. On a clear evening the sun now sits on the horizon as it sets, as it does on Fast, Fancy and Ultra. As rain sets in, the sun now dims to a soft warm disc, as the sunset glow does, instead of staying a white-hot disc in a grey sky.\n\nFast, Fancy and Ultra: the orange sunset band now fades in rain and storms, so a stormy evening is grey. On Fancy, the far water no longer shows as a pale band under the black night sky in rain. On Fast, kelp out at sea no longer shows as dark dots and stalks along the horizon. Apart from these, Fast and Fancy look exactly as in 0.5.4.\n\nEvery look: the camera no longer shakes on the death screen. The tilt from the last hit settles within half a second.",
+      "image": null,
+      "url": null
+    },
+    {
       "id": "0.5.4",
       "version": "0.5.4",
       "title": "Blockcraft: Skywright 0.5.4, the Ultra & Skyglow Update",

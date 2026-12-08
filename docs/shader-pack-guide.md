@@ -80,7 +80,9 @@ vec3 bcGrade(vec3 c) { ... }   // functions the game calls from its own programs
 
 Every slot: `bcSun` (toward the sun, xyz; w 1 when it is the moon's turn; in a Shaders frame the sun's path leans 28
 degrees to the south, so this is the leaned direction), `bcAir` (rain, thunder, sky-storm, daylight, each 0..1), `bcTime`
-(world time, 0..24000), `bcCameraY`, `bcInvViewProj`, `bcSunColor` (the direct light's color, the sun's or the moon's),
+(the game's ticks, 0..24000: still while the game is paused and never moved by a bed or `/time`; it starts again
+every 24000 ticks, so anything that moves with it should come round a whole number of times in 24000 or it jumps once
+every 20 minutes), `bcCameraY`, `bcInvViewProj`, `bcSunColor` (the direct light's color, the sun's or the moon's),
 `bcSkyColor` (the sky's light on what the sun doesn't reach), `bcMoonLit` (the moon phase's lit share, 0..1), `bcEdge`
 (the world's edge: from x to y blocks it should melt into the sky), `bcCloudBottom` (the cloud layer's bottom, world y),
 `bcLuma(c)`. A pass also has `vUV` (0..1), `fragColor` (location 0) and `uTexel`.
@@ -105,6 +107,11 @@ the example; the shortest is `fragColor = vec4(bcSkyColor, 1.0); fragMask = vec4
 **In a Shaders frame** the haze does the distance fog's job (the game's fog is pushed out of reach and its Mist is off),
 Fancy's box clouds are hidden while Volumetric Clouds draws, the game's own color grade stands aside for the `grade`
 slot, and the wind's gust streaks and the rain's splash sprites aren't drawn.
+
+**Water and the haze.** Water writes no depth, so at a water pixel `bcApplyHaze` finds the bed behind the water, at the
+bed's own distance, and only where a bed is drawn. Blockcraft Shaders' open water therefore lays the mist on itself,
+toward the sky map's horizon, and covers its pixel whole; the game keeps `bcApplyHaze` off such a pixel. Ice, running
+water, water under a roof and the water's fade at the world's edge take `bcApplyHaze` as the land does.
 
 The names in `bc_common.glsl` only change with a new format.
 
